@@ -22,9 +22,6 @@ A MySQL-based project to manage student records.
 1. Import SQL file
 2. Execute queries
 
-## 📸 Output
-(Add screenshots here)
-
 ## 🚀 Future Improvements
 - Add frontend (HTML/CSS/JS)
 - Convert to full web app
